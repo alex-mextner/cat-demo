@@ -7,10 +7,14 @@ import { Label, SampleDefault as LabelSampleDefault } from './components/ui/labe
 import { Dialog, SampleDefault as DialogSampleDefault } from './components/ui/dialog';
 import { Button, SampleDefault as ButtonSampleDefault } from './components/ui/button';
 
+function PreviewDialog({ children, ...props }: Partial<React.ComponentProps<typeof Dialog>>) {
+  return <Dialog {...props}>{children}</Dialog>;
+}
+
 const componentRegistry: Record<string, React.ComponentType<Record<string, unknown>>> = {
   'src/components/ui/card.tsx': Card,
   'src/components/ui/label.tsx': Label,
-  'src/components/ui/dialog.tsx': Dialog,
+  'src/components/ui/dialog.tsx': PreviewDialog,
   'src/components/ui/button.tsx': Button,
 };
 
