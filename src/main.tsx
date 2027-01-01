@@ -6,7 +6,7 @@ import CanvasPreview from './__canvas_preview__';
 import './index.css';
 
 const PreviewGuard = () => {
-  if (process.env.NODE_ENV !== 'development') {
+  if (!import.meta.env.DEV) {
     return <div style={{ padding: '20px' }}>Preview not available in production</div>;
   }
   return <CanvasPreview />;

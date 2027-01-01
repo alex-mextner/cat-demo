@@ -1,6 +1,5 @@
 import * as React from "react"
 import { cn } from "@/lib/utils"
-import { IconX } from "@tabler/icons-react"
 
 interface DialogProps {
   open?: boolean
